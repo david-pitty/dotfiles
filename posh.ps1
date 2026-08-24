@@ -73,7 +73,7 @@ function gg! { git stash pop }
 function ggx { git stash drop }
 function ggs { git stash list }
 function ggd { git stash show -p stash@{0} }
-function gm { git merge --no-ff $args }
+function gm { git merge $args }
 function gma { git merge --abort }
 function gb { git branch $args }
 function gba { git branch -a }
