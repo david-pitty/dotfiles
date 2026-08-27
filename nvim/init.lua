@@ -126,6 +126,7 @@ vim.api.nvim_set_keymap('x', '<leader>S', ':<C-u>lua SurroundLines()<CR>', { nor
 vim.api.nvim_set_keymap('x', '<Leader>i', ':norm I', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('x', '<Leader>a', ':norm A', { noremap = true, silent = true })
 
+vim.api.nvim_set_keymap('n', 'vw', 'viw', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('n', 'yw', 'yiw', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('n', '<S-y>', 'y$', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('n', '<Leader>O', 'O<Esc>j', { noremap = true, silent = true })
