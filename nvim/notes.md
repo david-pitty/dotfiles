@@ -7,8 +7,7 @@
 
 ## To Upper/Lowercase
 `:%s/pattern/\U\0`
-- change pattern to upper case
-- \L for lowercase
+- Prefix regex capture group with \U or \L to change to upper or lower case
 
 ## Git grep
 `vim.opt.grepprg = 'git grep -n'`
